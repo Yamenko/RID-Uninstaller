@@ -1735,6 +1735,15 @@ const ru: Record<keyof typeof en, string> = {
   "col.source": "Источник",
   "ev.rule": "база правил",
   "prefs.list": "Список",
+  "prefs.ai": "ИИ",
+  "prefs.aiEnabled": "Использовать свой сервис ИИ (совместимый с OpenAI)",
+  "prefs.aiAddress": "Адрес API:",
+  "prefs.aiAddressHint": "https://api.openai.com/v1",
+  "prefs.aiKey": "Ключ API:",
+  "prefs.aiKeyHint": "Для локальных серверов можно оставить пустым",
+  "prefs.aiModel": "Модель:",
+  "prefs.aiModelHint": "Например gpt-4o-mini",
+  "prefs.aiHint": "Задавайте вопросы своей модели вместо сервера проекта. Ключ хранится только на этом компьютере.",
 };
 
 export type MsgKey = keyof typeof en;
